@@ -1,0 +1,17 @@
+npx create-next-app@latest shop
+
+MERN:
+ cmd:
+    npx create-next-app@latest shop
+     cd shop
+        code .
+
+layout.tsx remove childern and check
+
+app
+    page.tsx : remove all code from retrun and return main tag:
+
+app create 2 folders home,aboutus
+both folder has page.tsx
+
+  
