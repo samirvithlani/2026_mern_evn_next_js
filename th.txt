@@ -15,5 +15,7 @@ app create 2 folders home,aboutus
 both folder has page.tsx
 
   
+group routing:
+() -->braces
 
-
+<route path = "/productdetail/:id>

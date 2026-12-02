@@ -6,6 +6,7 @@ export default function Navbar(){
             <Link href="/">LOGO</Link>
             <Link href="/home">Home</Link>
             <Link href="/aboutus">ABOUTUS</Link>
+            <Link href="/products">PRODUCTS</Link>
         </nav>
     )
 }
