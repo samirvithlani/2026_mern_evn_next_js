@@ -67,3 +67,9 @@ export const products: Product[] = [
         category: "Laptop"
     }
 ];
+
+export  function GetProductById(id:string) {
+
+    return products.find((pr)=>pr.id  == id as string)
+
+}
