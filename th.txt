@@ -19,3 +19,19 @@ group routing:
 () -->braces
 
 <route path = "/productdetail/:id>
+
+
+server:
+next server side rendering:
+
+url creation:
+folder base url creation:
+
+
+api creation
+    app/api
+    user modules
+    localhost:3000/api/users
+    to create this kind of url
+    crate folder users inside api folder
+
