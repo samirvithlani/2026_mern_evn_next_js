@@ -6,7 +6,11 @@ import {NextRequest,NextResponse} from "next/server"
 export  async function GET(req:NextRequest){
     await connectDB();
 
-    const foundUsers = await User.find({})
+    //const foundUsers = await User.find({}).populate("departmentId")
+    const foundUsers = await User.find({}).populate({
+        path:"departmentId",
+        //model:
+    })
 
     
     return NextResponse.json({
